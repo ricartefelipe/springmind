@@ -51,7 +51,12 @@ Testcontainers sobe Postgres efêmero para testes de integração (PIX, saldo, l
 | GET/POST | `/beneficiaries` | Bearer |
 | DELETE | `/beneficiaries/{id}` | Bearer |
 | POST | `/transfers/pix` | Bearer + `Idempotency-Key` |
+| GET | `/transfers/pix/qr-payload` | Bearer |
 | GET | `/transfers/{id}` | Bearer |
+| GET | `/notifications` | Bearer |
+| POST | `/notifications/{id}/read` | Bearer |
+| POST | `/notifications/read-all` | Bearer |
+| GET | `/me/onboarding` | Bearer |
 
 Contrato OpenAPI: `docs/contracts/vuemind-wallet-openapi.yaml`.
 
