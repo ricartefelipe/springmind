@@ -21,7 +21,9 @@ API em `http://localhost:9088`; o Postgres fica acessível somente à API no Doc
 ./mvnw spring-boot:run
 ```
 
-API em `http://localhost:8080`.
+API em `http://localhost:8080`. Usa o Postgres em `localhost:5432` (database `springmind`, user/senha
+`springmind`); o do `docker compose` não fica exposto no host. Para outro banco, defina `SPRING_DATASOURCE_URL`,
+`SPRING_DATASOURCE_USERNAME` e `SPRING_DATASOURCE_PASSWORD`.
 
 ## Credenciais demo
 
