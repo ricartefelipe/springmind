@@ -1,6 +1,6 @@
 # SpringMind Wallet API
 
-API Spring Boot 3.3 da carteira digital VueMind — backend canônico com PostgreSQL, Flyway, Spring Security (Bearer mock) e testes com Testcontainers.
+API Spring Boot 4.0 da carteira digital VueMind — backend canônico com PostgreSQL, Flyway, Spring Security (Bearer mock) e testes com Testcontainers.
 
 ## Pré-requisitos
 
