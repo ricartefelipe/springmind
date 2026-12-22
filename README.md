@@ -1,6 +1,6 @@
 # SpringMind Wallet API
 
-API Spring Boot 3.3 da carteira digital VueMind — backend canônico com PostgreSQL, Flyway, Spring Security (Bearer mock) e testes com Testcontainers.
+API Spring Boot 4.0 da carteira digital VueMind — backend canônico com PostgreSQL, Flyway, Spring Security (Bearer mock) e testes com Testcontainers.
 
 ## Pré-requisitos
 
@@ -21,7 +21,9 @@ API em `http://localhost:9088`; o Postgres fica acessível somente à API no Doc
 ./mvnw spring-boot:run
 ```
 
-API em `http://localhost:8080`.
+API em `http://localhost:8080`. Usa o Postgres em `localhost:5432` (database `springmind`, user/senha
+`springmind`); o do `docker compose` não fica exposto no host. Para outro banco, defina `SPRING_DATASOURCE_URL`,
+`SPRING_DATASOURCE_USERNAME` e `SPRING_DATASOURCE_PASSWORD`.
 
 ## Credenciais demo
 
@@ -49,7 +51,12 @@ Testcontainers sobe Postgres efêmero para testes de integração (PIX, saldo, l
 | GET/POST | `/beneficiaries` | Bearer |
 | DELETE | `/beneficiaries/{id}` | Bearer |
 | POST | `/transfers/pix` | Bearer + `Idempotency-Key` |
+| GET | `/transfers/pix/qr-payload` | Bearer |
 | GET | `/transfers/{id}` | Bearer |
+| GET | `/notifications` | Bearer |
+| POST | `/notifications/{id}/read` | Bearer |
+| POST | `/notifications/read-all` | Bearer |
+| GET | `/me/onboarding` | Bearer |
 
 Contrato OpenAPI: `docs/contracts/vuemind-wallet-openapi.yaml`.
 
